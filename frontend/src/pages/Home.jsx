@@ -41,7 +41,7 @@ export default function Home() {
 
   useEffect(() => { fetchStats(); }, []);
 
-  if (loading) return <LoadingSpinner text="Loading dashboard..." />;
+  if (loading) return <LoadingSpinner text="Server waking up, please wait" />;
   if (error) return <ErrorState message={error} onRetry={fetchStats} />;
   if (!stats) return null;
 
