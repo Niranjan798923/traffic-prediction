@@ -104,7 +104,7 @@ export default function Visualization() {
 
   useEffect(() => { fetchData(); }, []);
 
-  if (loading) return <LoadingSpinner text="Loading visualizations..." />;
+  if (loading) return <LoadingSpinner text="Server waking up, please wait" />;
   if (error) return <ErrorState message={error} onRetry={fetchData} />;
   if (!data) return null;
 

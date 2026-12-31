@@ -89,7 +89,7 @@ export default function Prediction() {
     }
   };
 
-  if (pageLoading) return <LoadingSpinner text="Loading locations..." />;
+  if (pageLoading) return <LoadingSpinner text="Server waking up, please wait" />;
   if (error) return <ErrorState message={error} onRetry={() => window.location.reload()} />;
 
   const catStyle = result ? categoryColors[result.traffic_category] || categoryColors.Medium : null;
@@ -178,7 +178,7 @@ export default function Prediction() {
 
       {loading && (
         <div className="glass-card p-12">
-          <LoadingSpinner size="lg" text="Running ML prediction model..." />
+          <LoadingSpinner size="lg" text="Server waking up, please wait" />
         </div>
       )}
 
